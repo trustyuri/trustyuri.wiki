@@ -1,7 +1,9 @@
+Trusty URI Wiki
+===============
+
 This is the wiki for the trusty URI approach.
 
-Wish Lists
-----------
+### Wish Lists
 
 Would you like to use trusty URIs in another programming language than the ones currently supported?
 
@@ -11,9 +13,12 @@ Would you like to use trusty URIs for content other than plain files and RDF gra
 
 - _add your type of content here (and your name)_
 
+What other features would you like to have?
 
-Todo List
----------
+- _add your feature here (and your name)_
+
+
+### Todo List
 
 - Make test set and use it for all implementations
 - Add RB module to specification: same as RA but for single RDF graphs
