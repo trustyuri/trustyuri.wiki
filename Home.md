@@ -18,6 +18,11 @@ What other features would you like to have?
 - _add your feature here (and your name)_
 
 
+### Comments, Feedback, Brainstorming, etc.
+
+_(your text here)_
+
+
 ### Todo List
 
 - Make test set and use it for all implementations
