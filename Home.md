@@ -21,8 +21,3 @@ What other features would you like to have?
 ### Comments, Feedback, Brainstorming, etc.
 
 _(your text here)_
-
-
-### Todo List
-
-- Implement more functions for the Perl and Python implementations
