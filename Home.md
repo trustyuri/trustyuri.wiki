@@ -25,6 +25,4 @@ _(your text here)_
 
 ### Todo List
 
-- Make test set and use it for all implementations
-- Add RB module to specification: same as RA but for single RDF graphs
 - Implement more functions for the Perl and Python implementations
